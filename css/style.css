@@ -7,7 +7,7 @@ body {
 
 .container {
     width: 350px;
-    margin: 80px auto;
+    margin: 70px auto;
     padding: 25px;
     background: white;
     border-radius: 10px;
@@ -36,6 +36,7 @@ input {
     margin-top: 5px;
     border: 1px solid #ccc;
     border-radius: 5px;
+    box-sizing: border-box;
 }
 
 button {
@@ -47,6 +48,7 @@ button {
     border: none;
     border-radius: 5px;
     cursor: pointer;
+    font-size: 16px;
 }
 
 button:hover {
@@ -56,4 +58,8 @@ button:hover {
 a {
     color: #1a237e;
     text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
 }

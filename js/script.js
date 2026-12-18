@@ -1,10 +1,12 @@
-// Registration Function
+// STUDENT REGISTRATION
+
 function registerUser(event) {
+
     event.preventDefault();
 
-    let name = document.getElementById("name").value;
-    let regno = document.getElementById("regno").value;
-    let email = document.getElementById("email").value;
+    let name = document.getElementById("name").value.trim();
+    let regno = document.getElementById("regno").value.trim();
+    let email = document.getElementById("email").value.trim().toLowerCase();
     let password = document.getElementById("password").value;
     let confirmPassword = document.getElementById("confirmPassword").value;
 
@@ -19,6 +21,13 @@ function registerUser(event) {
 
     if (existingUser) {
         alert("Email already registered!");
+        return;
+    }
+
+    let existingRegno = users.find(user => user.regno === regno);
+
+    if (existingRegno) {
+        alert("Registration number already exists!");
         return;
     }
 
@@ -39,12 +48,14 @@ function registerUser(event) {
 }
 
 
-// Login Function
+// STUDENT LOGIN
+
 function loginUser(event) {
+
     event.preventDefault();
 
-    let email = document.getElementById("email").value;
-    let password = document.getElementById("password").value;
+    let email = document.getElementById("loginEmail").value.trim().toLowerCase();
+    let password = document.getElementById("loginPassword").value;
 
     let users = JSON.parse(localStorage.getItem("users")) || [];
 
@@ -53,10 +64,13 @@ function loginUser(event) {
     );
 
     if (user) {
+
         alert("Login Successful! Welcome " + user.name);
 
-        window.location.href = "dashboard.html";
     } else {
+
         alert("Invalid Email or Password!");
+
     }
+
 }

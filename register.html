@@ -1,11 +1,46 @@
-<form onsubmit="loginUser(event)">
-    <label>Email Address</label>
-    <input type="email" id="email" required>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
 
-    <label>Password</label>
-    <input type="password" id="password" required>
+    <div class="container">
 
-    <button type="submit">Login</button>
-</form>
+        <h1>Online Examination System</h1>
+        <h2>Student Registration</h2>
 
-<script src="script.js"></script>
+        <form onsubmit="registerUser(event)">
+
+            <label>Full Name</label>
+            <input type="text" id="name" placeholder="Enter your name" required>
+
+            <label>Registration Number</label>
+            <input type="text" id="regno" placeholder="Enter registration number" required>
+
+            <label>Email Address</label>
+            <input type="email" id="email" placeholder="Enter your email" required>
+
+            <label>Password</label>
+            <input type="password" id="password" placeholder="Create password" required>
+
+            <label>Confirm Password</label>
+            <input type="password" id="confirmPassword" placeholder="Confirm password" required>
+
+            <button type="submit">Register</button>
+
+        </form>
+
+        <p>Already have an account?
+            <a href="login.html">Login Here</a>
+        </p>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
